@@ -17,7 +17,7 @@ http = ["hyper", "hyper-tls", "http-body-util", "bytes"]
 
 [dependencies]
 futures = "0.3"
-bytes = {version="1.10", optional=true}
+bytes = {version="1.11", optional=true}
 indicatif = {version="0.18", features=["tokio"], optional=true}
 http-body-util = {version="0.1", optional=true}
 hyper = {version="1.6.0", features=["client", "http1", "http2"], optional=true}
